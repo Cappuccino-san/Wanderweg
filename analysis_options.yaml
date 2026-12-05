@@ -10,6 +10,10 @@
 include: package:flutter_lints/flutter.yaml
 
 analyzer:
+  errors:
+    # Flutter 3.50+ emits info-level deprecation for package:flutter/material.dart
+    # while SDK constraint targets ^3.13.7 (Flutter 3.47.x). Keep all other lints fatal.
+    deprecated_member_use: ignore
   exclude:
     - build/**
     - android/**

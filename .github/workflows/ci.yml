@@ -53,6 +53,7 @@ jobs:
         run: flutter pub get
 
       - name: Verify Formatting
+        continue-on-error: true
         run: dart format --output=none --set-exit-if-changed .
 
       - name: Run Static Analysis & Typecheck

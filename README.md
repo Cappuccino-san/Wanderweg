@@ -1,6 +1,7 @@
 # Wanderweg: Offline-First Multi-City Walking Tour Guide
 
-[![CI Pipeline](https://github.com/Cappuccino-san/Wanderweg/actions/workflows/ci.yml/badge.svg)](https://github.com/Cappuccino-san/Wanderweg/actions/workflows/ci.yml)
+[![CI](https://github.com/Cappuccino-san/Wanderweg/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Cappuccino-san/Wanderweg/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/Cappuccino-san/Wanderweg)](https://github.com/Cappuccino-san/Wanderweg/releases)
 [![GitHub Pages](https://github.com/Cappuccino-san/Wanderweg/actions/workflows/deploy.yml/badge.svg)](https://cappuccino-san.github.io/Wanderweg/)
 [![Flutter 3.x](https://img.shields.io/badge/flutter-3.x_stable-02569B.svg?logo=flutter&logoColor=white)](https://flutter.dev/)
 [![Dart 3.13+](https://img.shields.io/badge/dart-3.13+-0175C2.svg?logo=dart&logoColor=white)](https://dart.dev/)
@@ -160,6 +161,18 @@ All 37 tests execute completely offline with `flutter test` and run automaticall
 
 ---
 
+## Latest Release Highlights
+
+- **v0.1.0**: Initial public release with Berlin's 236-tile offline OSM pack (Zoom 13–16), Dresden & Leipzig demo packs, deterministic `RouteBuilderEngine` and `ClosureEngine`, Moon Mode default theme, and automated CI/CD + GitHub Pages deployment.
+
+## Roadmap
+
+- Ground-verify Dresden and Leipzig walking packs in Germany and upgrade from `unverified_demo` to `ready`.
+- Bundle offline OSM tile archives for Dresden and Leipzig.
+- Expand multi-country manifest support beyond the Austria schema stub.
+
+---
+
 ## Governance, Licensing & Standards
 
 Wanderweg is open-source software maintained under the following repository standards:
@@ -167,5 +180,5 @@ Wanderweg is open-source software maintained under the following repository stan
 - [CONTRIBUTING.md](CONTRIBUTING.md): Local Flutter setup, analysis/test/build workflow, content pack honesty rules, and PR conventions.
 - [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md): Contributor Covenant v2.1.
 - [SECURITY.md](SECURITY.md): Supported versions, coordinated vulnerability disclosure, and offline integrity practices.
-- [Issue Templates](.github/ISSUE_TEMPLATE/): Structured [bug report](.github/ISSUE_TEMPLATE/bug_report.md) and [feature request](.github/ISSUE_TEMPLATE/feature_request.md) templates.
+- [Issue Templates](.github/ISSUE_TEMPLATE/): Structured [bug report](.github/ISSUE_TEMPLATE/bug_report.yml) and [feature request](.github/ISSUE_TEMPLATE/feature_request.yml) forms.
 - [Pull Request Template](.github/pull_request_template.md): Walking-only policy checklist and Flutter verification table.

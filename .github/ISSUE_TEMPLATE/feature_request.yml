@@ -1,0 +1,32 @@
+name: Feature Request
+description: Propose a walking-first feature, city pack, or improvement for Wanderweg
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Wanderweg is a walking-only, offline-first virtual tour guide. Proposals must not introduce bookings, checkouts, payments, affiliate links, or account walls.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Opportunity
+      description: What walking-tour experience or technical gap does this address?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+      description: Describe the feature, city pack, or architectural change.
+    validations:
+      required: true
+  - type: checkboxes
+    id: policy
+    attributes:
+      label: Wanderweg Policy Alignment
+      options:
+        - label: This proposal keeps Wanderweg 100% walking-only (no bookings, payments, or affiliate links).
+          required: true
+        - label: This proposal works offline-first or degrades gracefully in Airplane Mode.
+          required: true

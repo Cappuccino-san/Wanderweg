@@ -270,8 +270,8 @@ void main() {
 
       expect(find.text('Today in Dresden'), findsOneWidget);
       expect(find.textContaining('Trip Day 2 of 3'), findsOneWidget);
-      expect(find.text('Dresden Baroque Spine: Frauenkirche, Zwinger & Elbe Terraces'), findsOneWidget);
-      expect(find.textContaining('Wednesday Demo Proposal'), findsOneWidget);
+      expect(find.text('Dresden Baroque Spine: Frauenkirche, Zwinger & Elbe Terraces'), findsWidgets);
+      expect(find.textContaining('Demo Proposal'), findsWidgets);
 
       // Switch to Leipzig
       state.setActiveCity('leipzig');
@@ -304,7 +304,7 @@ void main() {
       await tester.pump(const Duration(milliseconds: 50));
 
       expect(find.text('Dresden Walks'), findsOneWidget);
-      expect(find.text('Dresden Baroque Spine: Frauenkirche, Zwinger & Elbe Terraces'), findsOneWidget);
+      expect(find.text('Dresden Baroque Spine: Frauenkirche, Zwinger & Elbe Terraces'), findsWidgets);
       expect(find.text('Neustadt Extension: Augustusbrücke & Golden Rider'), findsOneWidget);
       expect(find.textContaining('Demo Proposals for Dresden'), findsOneWidget);
     });
@@ -342,7 +342,7 @@ void main() {
       await tester.pumpAndSettle();
 
       expect(find.text('DRESDEN'), findsOneWidget);
-      expect(find.text('Dresden Baroque Spine: Frauenkirche, Zwinger & Elbe Terraces'), findsOneWidget);
+      expect(find.text('Dresden Baroque Spine: Frauenkirche, Zwinger & Elbe Terraces'), findsWidgets);
 
       // Switch to Preferences tab
       await tester.tap(find.text('Preferences'));

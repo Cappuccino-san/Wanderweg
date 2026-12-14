@@ -1,0 +1,48 @@
+name: Bug Report
+description: Report a defect in Wanderweg (offline maps, route planning, closure rules, or UI)
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug in Wanderweg. Please provide enough detail to reproduce the issue offline or online.
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: A clear, concise description of the bug.
+      placeholder: Describe the unexpected behavior...
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: Exact steps to reproduce the behavior.
+      placeholder: |
+        1. Open Berlin pack in Airplane Mode
+        2. Tap '...'
+        3. Observe '...'
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Web (Chrome / Desktop)
+        - Android
+        - iOS
+        - Windows
+        - macOS
+        - Linux
+    validations:
+      required: true
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Pre-submission Checks
+      options:
+        - label: I confirmed this is not caused by missing network access for unbundled demo cities (Dresden/Leipzig).
+          required: false
